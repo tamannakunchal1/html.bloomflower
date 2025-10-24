@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login & Signup | Blooms</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+  <div class="logo"> 
+    <img src="images/logo.jpg" alt="Blooms Flowers Logo"> <span>Blooms Flowers</span> 
+  </div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="cart.html">Cart</a>
+  </nav>
+</header>
+
+  <div class="container">
+    <div class="form-box">
+      <h2 id="formTitle">Login</h2>
+
+      <!-- LOGIN FORM -->
+      <form id="loginForm" class="form active">
+        <div class="input-group">
+          <label>Email or Number</label>
+          <input type="text" id="loginIdentifier" placeholder="Enter email or phone" />
+        </div>
+
+        <div class="input-group">
+          <label>Password</label>
+          <input type="password" id="loginPassword" placeholder="Enter password" />
+        </div>
+
+        <div class="forgot">
+          <a href="#" id="forgotPassword">Forgot Password?</a>
+        </div>
+
+        <button type="button" onclick="handleLogin()">Login</button>
+
+        <p class="switch">
+          Don't have an account? <a href="#" onclick="toggleForm('signup')">Sign Up</a>
+        </p>
+      </form>
+
+      <!-- SIGNUP FORM -->
+      <form id="signupForm" class="form">
+        <div class="input-group">
+          <label>Full Name</label>
+          <input type="text" id="signupName" placeholder="Enter full name" />
+        </div>
+
+        <div class="input-group">
+          <label>Email</label>
+          <input type="email" id="signupEmail" placeholder="Enter email" />
+        </div>
+
+        <p class="or">or</p>
+
+        <div class="input-group">
+          <label>Phone Number</label>
+          <input type="text" id="signupPhone" placeholder="Enter 10-digit number" />
+        </div>
+
+        <div class="input-group">
+          <label>Password</label>
+          <input type="password" id="signupPassword" placeholder="Create password" />
+        </div>
+
+        <button type="button" onclick="handleSignup()">Sign Up</button>
+
+        <p class="switch">
+          Already have an account? <a href="#" onclick="toggleForm('login')">Login</a>
+        </p>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

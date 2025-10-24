@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>All Products | Bloom Boutique</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="products-page">
+  <header>
+    <div class="logo">
+      <img src="images/logo.jpg" alt="Blooms Flowers Logo" />
+      <span>Blooms Flowers</span>
+    </div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="cart.html">Cart <span id="cart-count">0</span></a>
+      <a href="account.html">Account</a>
+    </nav>
+  </header>
+
+  <h1 class="page-title">Our Flower Collection</h1>
+
+  <main class="product-grid">
+    <!--  Rose Bouquet -->
+    <section class="product-details">
+      <div class="product-images">
+        <img id="main-image-rose" src="images/rose_full.png" alt="Rose Bouquet" />
+        <div class="thumbnails">
+          <img src="images/rose_full.png" onclick="changeImage('rose', this.src)" alt="Rose full view" />
+          <img src="images/rose_front.png" onclick="changeImage('rose', this.src)" alt="Rose front view" />
+          <img src="images/rose_side.png" onclick="changeImage('rose', this.src)" alt="Rose side view" />
+        </div>
+      </div>
+      <div class="product-info">
+        <h2>Rose Bouquet</h2>
+        <p class="price">₹699</p>
+        <p class="desc">A stunning bouquet of red roses, perfect for expressing love and warmth.</p>
+        <!--added parameters (name, price, image) -->
+        <button onclick="addToCart('Rose Bouquet', 699, 'images/rose_full.png')">Add to Cart</button>
+      </div>
+    </section>
+
+    <!-- Lily Bouquet -->
+    <section class="product-details">
+      <div class="product-images">
+        <img id="main-image-lily" src="images/lily_front.png" alt="White Lily Bouquet" />
+        <div class="thumbnails">
+          <img src="images/lily_face.png" onclick="changeImage('lily', this.src)" alt="Lily face view" />
+          <img src="images/lily_front.png" onclick="changeImage('lily', this.src)" alt="Lily front view" />
+          <img src="images/lily_side.png" onclick="changeImage('lily', this.src)" alt="Lily side view" />
+        </div>
+      </div>
+      <div class="product-info">
+        <h2>White Lilies</h2>
+        <p class="price">₹549</p>
+        <p class="desc">Elegant white lilies symbolizing purity and calm — perfect for any occasion.</p>
+        <button onclick="addToCart('White Lilies', 549, 'images/lily_front.png')">Add to Cart</button>
+      </div>
+    </section>
+
+    <!-- Tulip Bouquet -->
+    <section class="product-details">
+      <div class="product-images">
+        <img id="main-image-tulip" src="images/tulip_front.png" alt="Tulip Bouquet" />
+        <div class="thumbnails">
+          <img src="images/tulip_front.png" onclick="changeImage('tulip', this.src)" alt="Tulip front view" />
+          <img src="images/tulip_top.png" onclick="changeImage('tulip', this.src)" alt="Tulip top view" />
+          <img src="images/tulip_zoom.png" onclick="changeImage('tulip', this.src)" alt="Tulip zoom view" />
+        </div>
+      </div>
+      <div class="product-info">
+        <h2>Colorful Tulips</h2>
+        <p class="price">₹599</p>
+        <p class="desc">Bright and colorful tulips that bring cheer and happiness to any room.</p>
+        <button onclick="addToCart('Colorful Tulips', 599, 'images/tulip_front.png')">Add to Cart</button>
+      </div>
+    </section>
+
+    <!-- Orchid Bouquet -->
+    <section class="product-details">
+      <div class="product-images">
+        <img id="main-image-orchid" src="images/orchid_front.png" alt="Orchid Bouquet" />
+        <div class="thumbnails">
+          <img src="images/orchid_front.png" onclick="changeImage('orchid', this.src)" alt="Orchid front view" />
+          <img src="images/orchid_side.png" onclick="changeImage('orchid', this.src)" alt="Orchid side view" />
+          <img src="images/orchid_top.png" onclick="changeImage('orchid', this.src)" alt="Orchid top view" />
+        </div>
+      </div>
+      <div class="product-info">
+        <h2>Blue Orchids</h2>
+        <p class="price">₹799</p>
+        <p class="desc">Exotic blue orchids that symbolize luxury, beauty, and uniqueness.</p>
+        <button onclick="addToCart('Blue Orchids', 799, 'images/orchid_front.png')">Add to Cart</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Bloom Boutique | All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

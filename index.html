@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bloom Boutique | Flower Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="home-page">
+
+  <!-- Header -->
+  <header>
+    <div class="logo"> 
+      <img src="images/logo.jpg" alt="Blooms Flowers Logo"> 
+      <span>Blooms Flowers</span> 
+    </div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="cart.html">Cart <span id="cart-count">0</span></a>
+      <a href="account.html">Account</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section --> 
+  <section class="hero single-hero"> 
+    <img src="images/slide1.jpg" alt="Fresh Flowers" class="hero-img"> 
+    <div class="hero-text"> 
+        <h1>Fresh Flowers, Fresh Smiles</h1> 
+        <p>Delivering happiness with every bouquet</p> 
+        <a href="#products" class="shop-btn">Shop Now</a> 
+    </div> 
+  </section>
+
+  <!-- Featured Products -->
+  <section class="products" id="products">
+    <h2>Our Best Sellers</h2>
+    <div class="product-grid">
+
+      <div class="product-card">
+        <img src="images/rose_full.png" alt="Rose Bouquet">
+        <h3>Rose Bouquet</h3>
+        <p>₹699</p>
+        <!-- Passing product info to JS -->
+        <button onclick="addToCart('Rose Bouquet', 699, 'images/rose_full.png')">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="images/lily_front.png" alt="White Lilies">
+        <h3>White Lilies</h3>
+        <p>₹549</p>
+        <button onclick="addToCart('White Lilies', 549, 'images/lily_front.png')">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="images/tulip_front.png" alt="Colorful Tulips">
+        <h3>Colorful Tulips</h3>
+        <p>₹599</p>
+        <button onclick="addToCart('Colorful Tulips', 599, 'images/tulip_front.png')">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="images/orchid_front.png" alt="Blue Orchids">
+        <h3>Blue Orchids</h3>
+        <p>₹799</p>
+        <button onclick="addToCart('Blue Orchids', 799, 'images/orchid_front.png')">Add to Cart</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Bloom Boutique | All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
